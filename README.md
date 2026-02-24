@@ -1,2 +1,2 @@
 # MD5_SHA-1_QC
-Quantum Circuits for MD5 and SHA-1 Hash Functions
+Accompanying source codes for the paper, "Improved Quantum Cryptanalysis of MD5 and SHA-1".
